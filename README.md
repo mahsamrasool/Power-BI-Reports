@@ -3,7 +3,7 @@
 
 **Transforming complex data into actionable business insights.**
 
-Power BI Developer with **3.5 years of experience** in developing interactive dashboards, enterprise reporting solutions, and data-driven analytics. Specialized in **Power BI, DAX, Power Query, SQL, and data modeling**, with a focus on building scalable BI solutions that improve visibility, optimize performance, and support strategic decision-making.
+Power BI Developer with **3.5+ years of experience** in developing interactive dashboards, enterprise reporting solutions, and data-driven analytics. Specialized in **Power BI, DAX, Power Query, SQL, and data modeling**, with a focus on building scalable BI solutions that improve visibility, optimize performance, and support strategic decision-making.
 
 Experienced in delivering analytics solutions across **manufacturing, finance, sales, healthcare, and human resources**, translating business requirements into meaningful KPIs and intuitive reporting experiences.
 
