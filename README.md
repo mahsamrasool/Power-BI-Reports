@@ -27,6 +27,8 @@ Experienced in delivering analytics solutions across **manufacturing, finance, s
 ### 01. Textile Manufacturing Dashboard
 **Production Analytics | Operational Excellence | KPI Monitoring**
 
+![Textile Manufacturing Dashboard](./textile-dashboard.png)
+
 An interactive manufacturing dashboard designed to monitor production performance, resource utilization, product quality, and operational efficiency.
 
 - Analyze actual vs. planned production and monthly output trends.
@@ -41,10 +43,13 @@ An interactive manufacturing dashboard designed to monitor production performanc
 **Technologies:** Power BI, DAX, Power Query, HTML, CSS
 
 **Live Dashboard:** [View Textile Manufacturing Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDM1ZjVjZTktZWNhMC00OGEyLWE4MzktODEzZDYwNzcyMjFiIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
----![Textile Manufacturing Dashboard](textile-dashboard.png)
+
+---
 
 ### 02. Finance & Budget Command Center
 **Financial Analytics | Budget Control | Revenue Forecasting**
+
+![Finance & Budget Dashboard](./finance-dashboard.png)
 
 A financial intelligence dashboard for analyzing profitability, budget performance, revenue trends, and financial growth opportunities.
 
@@ -61,11 +66,12 @@ A financial intelligence dashboard for analyzing profitability, budget performan
 
 **Live Dashboard:** [View Finance & Budget Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2U5ZWIyMTAtNDAzNC00N2IzLWI0NzYtYWI2ZjZjMTEzZWVhIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
-
 ---
 
 ### 03. Clinical Reporting Dashboard
 **Healthcare Analytics | Clinical Outcomes | Performance Monitoring**
+
+![Clinical Reporting Dashboard](./medical-dashboard.png)
 
 A healthcare reporting solution designed to support clinical performance analysis and data-driven healthcare decisions.
 
@@ -82,6 +88,8 @@ A healthcare reporting solution designed to support clinical performance analysi
 
 ### 04. Human Resources Dashboard
 **Workforce Analytics | Recruitment | Employee Performance**
+
+![Human Resources Dashboard](./hr-dashboard.png)
 
 An HR analytics dashboard designed to provide visibility into workforce performance, employee lifecycle metrics, and organizational productivity.
 
