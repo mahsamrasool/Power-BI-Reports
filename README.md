@@ -41,8 +41,7 @@ An interactive manufacturing dashboard designed to monitor production performanc
 **Technologies:** Power BI, DAX, Power Query, HTML, CSS
 
 **Live Dashboard:** [View Textile Manufacturing Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDM1ZjVjZTktZWNhMC00OGEyLWE4MzktODEzZDYwNzcyMjFiIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
-![Textile Manufacturing Dashboard](textile-dashboard.png)
----
+---![Textile Manufacturing Dashboard](textile-dashboard.png)
 
 ### 02. Finance & Budget Command Center
 **Financial Analytics | Budget Control | Revenue Forecasting**
