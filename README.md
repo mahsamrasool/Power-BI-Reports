@@ -27,7 +27,7 @@ Experienced in delivering analytics solutions across **manufacturing, finance, s
 ### 01. Textile Manufacturing Dashboard
 **Production Analytics | Operational Excellence | KPI Monitoring**
 
-![Textile Manufacturing Dashboard](./textile-dashboard.png)
+![Textile Manufacturing Dashboard](./textile-dashboard.png.png)
 
 An interactive manufacturing dashboard designed to monitor production performance, resource utilization, product quality, and operational efficiency.
 
@@ -49,7 +49,7 @@ An interactive manufacturing dashboard designed to monitor production performanc
 ### 02. Finance & Budget Command Center
 **Financial Analytics | Budget Control | Revenue Forecasting**
 
-![Finance & Budget Dashboard](./finance-dashboard.png)
+![Finance & Budget Dashboard](./finance-dashboard.png.png)
 
 A financial intelligence dashboard for analyzing profitability, budget performance, revenue trends, and financial growth opportunities.
 
@@ -71,7 +71,7 @@ A financial intelligence dashboard for analyzing profitability, budget performan
 ### 03. Clinical Reporting Dashboard
 **Healthcare Analytics | Clinical Outcomes | Performance Monitoring**
 
-![Clinical Reporting Dashboard](./medical-dashboard.png)
+![Clinical Reporting Dashboard](./medical-dashboard.png.png)
 
 A healthcare reporting solution designed to support clinical performance analysis and data-driven healthcare decisions.
 
@@ -89,7 +89,7 @@ A healthcare reporting solution designed to support clinical performance analysi
 ### 04. Human Resources Dashboard
 **Workforce Analytics | Recruitment | Employee Performance**
 
-![Human Resources Dashboard](./hr-dashboard.png)
+![Human Resources Dashboard](./hr-dashboard.png.png)
 
 An HR analytics dashboard designed to provide visibility into workforce performance, employee lifecycle metrics, and organizational productivity.
 
