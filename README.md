@@ -1,9 +1,10 @@
+
 # Mahsam Rasool
 ### Power BI Developer | Business Intelligence Specialist
 
 **Transforming complex data into actionable business insights.**
 
-Power BI Developer with **3.5+ years of experience** in developing interactive dashboards, enterprise reporting solutions, and data-driven analytics. Specialized in **Power BI, DAX, Power Query, SQL, and data modeling**, with a focus on building scalable BI solutions that improve visibility, optimize performance, and support strategic decision-making.
+Power BI Developer with **4+ years of experience** in developing interactive dashboards, enterprise reporting solutions, and data-driven analytics. Specialized in **Power BI, DAX, Power Query, SQL, and data modeling**, with a focus on building scalable BI solutions that improve visibility, optimize performance, and support strategic decision-making.
 
 Experienced in delivering analytics solutions across **manufacturing, finance, sales, healthcare, and human resources**, translating business requirements into meaningful KPIs and intuitive reporting experiences.
 
@@ -86,11 +87,10 @@ A healthcare reporting solution designed to support clinical performance analysi
 
 ---
 
-
 ### 04. Time & Attendance Portal
 **Employee Self-Service | Attendance Tracking | Leave Management**
 
-![Time & Attendance Portal](./attendance-portal.png) 
+![Time & Attendance Portal](./attendance-portal.png)
 
 An interactive Time & Attendance Portal designed to provide employees with visibility into attendance records, leave balances, approved leaves, and payroll deductions.
 
@@ -104,7 +104,7 @@ An interactive Time & Attendance Portal designed to provide employees with visib
 
 **Technologies:** Power BI, DAX, Power Query, HTML & CSS
 
-**Live Dashboard:** [View Time & Attendance Portal]([YOUR_POWER_BI_LINK](https://app.powerbi.com/view?r=eyJrIjoiMDA0MjJkNWEtNjMxNi00ZDdjLThiZjEtZjk1NTA4YWJiMGIxIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9))
+**Live Dashboard:** [View Time & Attendance Portal](https://app.powerbi.com/view?r=eyJrIjoiMDA0MjJkNWEtNjMxNi00ZDdjLThiZjEtZjk1NTA4YWJiMGIxIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
 ---
 
@@ -121,7 +121,8 @@ An interactive Time & Attendance Portal designed to provide employees with visib
 
 ## Connect With Me
 
-**LinkedIn:** [Mahsam Rasool](https://www.linkedin.com/in/mahsamrasool13)  
+**LinkedIn:** [Mahsam Rasool](https://www.linkedin.com/in/mahsamrasool13)
+
 **Email:** [mahsamrasool13@gmail.com](mailto:mahsamrasool13@gmail.com)
 
 ---
