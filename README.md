@@ -90,7 +90,7 @@ A healthcare reporting solution designed to support clinical performance analysi
 ### 04. Time & Attendance Portal
 **Employee Self-Service | Attendance Tracking | Leave Management**
 
-![Time & Attendance Portal](./attendace-portal.png)
+![Time & Attendance Portal](./attendace.png)
 
 An interactive Time & Attendance Portal designed to provide employees with visibility into attendance records, leave balances, approved leaves, and payroll deductions.
 
