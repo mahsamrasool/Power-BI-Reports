@@ -86,22 +86,25 @@ A healthcare reporting solution designed to support clinical performance analysi
 
 ---
 
-### 04. Human Resources Dashboard
-**Workforce Analytics | Recruitment | Employee Performance**
 
-![Human Resources Dashboard](./hr-dashboard.png.png)
+### 04. Time & Attendance Portal
+**Employee Self-Service | Attendance Tracking | Leave Management**
 
-An HR analytics dashboard designed to provide visibility into workforce performance, employee lifecycle metrics, and organizational productivity.
+![Time & Attendance Portal](./attendance-portal.png)
 
-- Analyze employee performance and workforce composition.
-- Monitor recruitment, onboarding, and employee retention.
-- Track attendance, leave, and workforce productivity.
-- Develop HR KPIs to support workforce planning.
-- Enable interactive reporting for talent management and HR decision-making.
+An interactive Time & Attendance Portal designed to provide employees with visibility into attendance records, leave balances, approved leaves, and payroll deductions.
 
-**Technologies:** Power BI, DAX, Power Query
+- Track daily employee attendance, including check-in, check-out, and attendance status.
+- Monitor Casual Leave, Earned Leave, and Half Pay Leave balances.
+- View approved leave requests, categories, dates, and durations.
+- Monitor late arrivals and attendance records.
+- Review employee deductions, including taxes, provident fund, and other payroll components.
+- Provide centralized access to employee profile and employment information.
+- Manage employee activities through an integrated To-Do List.
 
-**Live Dashboard:** [View Human Resources Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWQzOGViODktZTEyNy00NDI5LTllZWQtOWM0OTViZjJjYWY0IiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
+**Technologies:** Power BI, DAX, Power Query, HTML & CSS
+
+**Live Dashboard:** [View Time & Attendance Portal]([YOUR_POWER_BI_LINK](https://app.powerbi.com/view?r=eyJrIjoiMDA0MjJkNWEtNjMxNi00ZDdjLThiZjEtZjk1NTA4YWJiMGIxIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9))
 
 ---
 
